@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-01",
+    "total": 24,
+    "highPriority": 6,
+    "bullish": 19,
+    "bearish": 5,
+    "neutral": 0
+  },
+  {
     "date": "2026-11-30",
     "total": 24,
     "highPriority": 7,
@@ -227,14 +235,6 @@
     "date": "2026-11-02",
     "total": 24,
     "highPriority": 14,
-    "bullish": 23,
-    "bearish": 1,
-    "neutral": 0
-  },
-  {
-    "date": "2026-11-01",
-    "total": 24,
-    "highPriority": 10,
     "bullish": 23,
     "bearish": 1,
     "neutral": 0
