@@ -1,7 +1,51 @@
 {
-  "date": "2026-12-06",
-  "generatedAt": "2026-12-06T03:34:59.685Z",
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T03:51:34.458Z",
   "news": [
+    {
+      "id": "google-news-gold-macro-gold-approaches-3-750-with-the-federal-reserve-s-hawkish-tone-lingering-w",
+      "title": "Gold approaches $3,750! With the Federal Reserve’s hawkish tone lingering, why is capital suddenly flowing back into traditional safe-haven assets? - Moomoo",
+      "source": "Google News Gold Macro",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQejB4dFV2ZmVmcXJiaUc5X2tvNVFvaEk1b214dTQxNTZwUFJkU1JJSDZjcWQ2d0M3NGRHbnc5Vl9faVU5OVBUdHYyR0o2Z3VNQjNib3dsUDJPS3Zkdy1lWmdQQlVrWWNnWXVnSUQzaWdVSVZ1ZUMxVmlkZUp6OXVCMTZpQUlGWWpLMnFSNWxZWUdrOGFUUGw2Yndhd1loSGxXUUJjZ2RBNA?oc=5",
+      "publishedAt": "2026-12-07T02:46:49.000Z",
+      "priority": "high",
+      "impact": "bearish",
+      "scope": "global",
+      "reason": "新闻涉及加息、美元走强或收益率上升，通常会提高持有黄金的机会成本，对金价形成压力。"
+    },
+    {
+      "id": "google-news-gold-macro-gold-steadies-as-traders-assess-fed-s-appetite-for-rate-hikes-bloomberg",
+      "title": "Gold Steadies as Traders Assess Fed’s Appetite for Rate Hikes - Bloomberg",
+      "source": "Google News Gold Macro",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ0pDNmJrdVRNNlZUZTRNcGpzc2lKbHdpZmdjb3ZIWk51aEptdTZTNG5nT245UVk2a1BwOUNQMW5SUTI1WjBYelRVZ3NEYWMwYkx6WW8wZWhHNVhkR05Xd19RdXRXZmpYOHVvejhXclhoaTI5d0xhazM4Z3c3aTlOM2duQW5pMi1mbk5oNEF3UTJpWG5SbjllcmxEMHNWTnJwOUwtUGc0QnB0VTRQVTd3VzhB?oc=5",
+      "publishedAt": "2026-12-07T02:15:00.000Z",
+      "priority": "high",
+      "impact": "bearish",
+      "scope": "global",
+      "reason": "新闻涉及加息、美元走强或收益率上升，通常会提高持有黄金的机会成本，对金价形成压力。"
+    },
+    {
+      "id": "google-news-gold-macro-gold-steadies-as-traders-assess-fed-s-appetite-for-rate-hikes-the-busines",
+      "title": "Gold steadies as traders assess Fed’s appetite for rate hikes - The Business Times",
+      "source": "Google News Gold Macro",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWHZGekxHYXVpZXZDMkNrdUs4OWhDZGRFXzlRWTMxalNiUXFCbWt2MXhHaDlJUDJsU3VXVGhCbWpFY2NycEhpZXZhTW0zUzhVTTNYWXNlWnJZYUxuV3RTb0Y2OVVBa09QZjYxS1l5TG1wTF9XZWZvR05ka09xU2V4dGRnT19yUjhKU3RqVjkzU2FSdVU5ZHZVQTdoYW0tbFlEeWJMeW5vM3F3WUtGLS1uZWxIQW5XMTZURE1NdXVFSzk?oc=5",
+      "publishedAt": "2026-12-07T00:36:00.000Z",
+      "priority": "high",
+      "impact": "bearish",
+      "scope": "global",
+      "reason": "新闻涉及加息、美元走强或收益率上升，通常会提高持有黄金的机会成本，对金价形成压力。"
+    },
+    {
+      "id": "google-news-gold-macro-gold-climbs-toward-3-800-silver-gains-as-weak-u-s-jobs-data-lifts-metals-",
+      "title": "Gold climbs toward $3,800, silver gains as weak U.S. jobs data lifts metals - Kitco PM Report - Kitco",
+      "source": "Google News Gold Macro",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNem8wSEFfLUhNYTYybnRyM19vVFkwRGJNRTAxS1I3bmZZcGhkOWZDd25DMFZBUm5peVpBay1wZWk1dl9TQ202WXFGOC1wc2VKdWdxNm0zX1M0QTJHeFFxdi1DRDRTalpiVkQyTWxxOXFKMTRLTjFaYWJkY3BlMFVwNFRzRnpuUTVONXJKRUF4TC02SDBuSHFOU2FKcllqRnJXZmlhT3hRWW5id3dZUnZMWS1hb0FlNUJYWmxn?oc=5",
+      "publishedAt": "2026-12-04T22:24:19.000Z",
+      "priority": "high",
+      "impact": "bullish",
+      "scope": "global",
+      "reason": "新闻涉及降息、通胀、避险或地缘风险，通常会降低持有黄金的机会成本或提升避险需求。"
+    },
     {
       "id": "google-news-gold-macro-gold-s-recovery-faces-a-critical-test-as-the-fed-and-inflation-take-cente",
       "title": "Gold’s recovery faces a critical test as the Fed and inflation take center stage - Kitco",
@@ -14,39 +58,6 @@
       "reason": "新闻涉及降息、通胀、避险或地缘风险，通常会降低持有黄金的机会成本或提升避险需求。"
     },
     {
-      "id": "google-news-gold-macro-gold-defies-a-hawkish-fed-as-december-s-strongest-window-nears-stonex",
-      "title": "Gold Defies a Hawkish Fed as December’s Strongest Window Nears - StoneX",
-      "source": "Google News Gold Macro",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQajg0OERUUy1HZTFRSFVqNVdIeTVFMnhUUkVsVS1HYm5DWEh6d0c1cFhTbnd4WWdJaDQyUE9keXhRaHdVS0JwSFlYUmJ3RGRzaFgtSUI2VlpCZ3VsbDJrYzQwblZmbGRHc2x0RWlpU0Z6VWJNSmkyeDNtaFVDUHRCM09MMzhPRmhKdEE0WG4yWjdhRDF2cHF2c051Qk9mN19xTzR3bzhGd2ZVU0tuRTAyTmJqR0NFU25Pd0VuT0d3?oc=5",
-      "publishedAt": "2026-12-02T23:31:07.000Z",
-      "priority": "high",
-      "impact": "bearish",
-      "scope": "global",
-      "reason": "新闻涉及加息、美元走强或收益率上升，通常会提高持有黄金的机会成本，对金价形成压力。"
-    },
-    {
-      "id": "google-news-gold-macro-gold-gains-54-silver-jumps-over-3-despite-rising-yields-hawkish-fed-expec",
-      "title": "Gold gains $54, silver jumps over 3% despite rising yields, hawkish Fed expectations - Kitco PM Report - Kitco",
-      "source": "Google News Gold Macro",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWERqSDhRU2Q3QW1ObnRGN3BKR2pWOTBQZFlWRnR0NG1ZN1dhWF9lVFBDclZ6RDYzUlNTR0laaFBHTlByXzV4T19pMWxxTEtrbkVPQjBZc3JTS2FKX0RrOGVVUnRHcWVUOXBEdkJHNlpRMnUtdUFFeEVnWXFiaVJGS0JLS1FRSXNxTFZJYWRJdVZCaWl0VTFkN1B2V3J4NmhjOENHNnNIUnNsa3Vyd0JzS2lzOA?oc=5",
-      "publishedAt": "2026-12-02T22:54:05.000Z",
-      "priority": "high",
-      "impact": "bearish",
-      "scope": "global",
-      "reason": "新闻涉及加息、美元走强或收益率上升，通常会提高持有黄金的机会成本，对金价形成压力。"
-    },
-    {
-      "id": "google-news-gold-macro-gold-risks-falling-into-the-low-3-000s-as-hawkish-fed-fuels-u-s-dollar-ra",
-      "title": "Gold risks falling into the low $3,000s as hawkish Fed fuels U.S. dollar rally - Analysts - Kitco",
-      "source": "Google News Gold Macro",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ0lnbTlUODJyLXV6c1FQcHdpTjRjeHRWSUFVbXZsOUEtMFhzSmpSUDRvYzU5SllLR3NrR0RCN1lCdUpuZi1NV0l0RW0zS1gtcmhMMVY2T1pPdHNCTkFWQlM3V0pqMUdxc0tra3pURjZuZFM4N25kRERyYmdEdVczM1QtTURnd180dGlNZ2tDX2VmcEpnNnRnTHRrQzQyYnFKU0UzYUpEdEtBVjdhcHRfSm5SQ0dBTjNj?oc=5",
-      "publishedAt": "2026-12-02T17:59:28.000Z",
-      "priority": "high",
-      "impact": "bearish",
-      "scope": "global",
-      "reason": "新闻涉及加息、美元走强或收益率上升，通常会提高持有黄金的机会成本，对金价形成压力。"
-    },
-    {
       "id": "google-news-gold-macro-gold-falls-to-more-than-one-year-low-after-data-shows-u-s-inflation-rose-",
       "title": "Gold falls to more than one-year low after data shows U.S. inflation rose further - CNBC",
       "source": "Google News Gold Macro",
@@ -56,6 +67,17 @@
       "impact": "bullish",
       "scope": "global",
       "reason": "新闻涉及降息、通胀、避险或地缘风险，通常会降低持有黄金的机会成本或提升避险需求。"
+    },
+    {
+      "id": "google-news-gold-macro-gold-trades-near-15-month-low-as-federal-reserve-rate-hike-expectations-w",
+      "title": "Gold Trades Near 15-Month Low as Federal Reserve Rate Hike Expectations Weigh on Prices - Yahoo Finance",
+      "source": "Google News Gold Macro",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObHdZdzk1ek1WVXB1SDBtU0NhS3JsT3prcVdiTTRaWnh5NmRNSXQydHZfQkpXT0dVWDFXSmV5RGRNQ0VoZGhIaEozeHFacDlYNDBtem5pLWY1R29tMDNhV3JibE9VSlFLUUI2UUp5VExkYm1UM0FDM1BIbjRuNUdOZ1hHbWxoSFR6aVRGbEFIQXZWMXVSQktyUnlqNA?oc=5",
+      "publishedAt": "2026-11-25T08:00:00.000Z",
+      "priority": "high",
+      "impact": "bearish",
+      "scope": "global",
+      "reason": "新闻涉及加息、美元走强或收益率上升，通常会提高持有黄金的机会成本，对金价形成压力。"
     },
     {
       "id": "google-news-gold-macro-gold-falls-2-on-hawkish-fed-bets-us-inflation-data-in-focus-reuters",
@@ -91,8 +113,19 @@
       "reason": "新闻涉及加息、美元走强或收益率上升，通常会提高持有黄金的机会成本，对金价形成压力。"
     },
     {
-      "id": "google-news-china-gold-波兰央行提前实现700吨黄金储备目标-行长提议2027年底增至1000吨-新浪财经-金融信息服务商",
-      "title": "波兰央行提前实现700吨黄金储备目标，行长提议2027年底增至1000吨 - 新浪财经_金融信息服务商",
+      "id": "google-news-gold-macro-gold-drops-to-14-month-low-as-dollar-yields-rise-on-hawkish-fed-rhetoric-",
+      "title": "Gold drops to 14-month low as dollar, yields rise on hawkish Fed rhetoric - CNBC",
+      "source": "Google News Gold Macro",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTXRXUlc4TVVGam9kXzJabE84a2tVS2g4dEUyUE9KbUhaNnVlU1VDaGdZX0RkZHJYaDhKdzVnVkdzVS1TOGF3RjlrVnBUOW5yUVpWa3p3dGR6XzNKZWp6R2c5VXdSR1BmQjJrUlFLZXNkWjNQS2lvcFQyX3RTWHJjQlFOX3dtRlhzSDU2Q01oZWtfVFpIbUF0X0V3WkZreTZGLVHSAacBQVVfeXFMT1BQel9WZ3VlTGtfVFBmR1V6OTRMWEhjQVVYejNzYUFZaWpGRU4xTUxVbjJmQnZSZHVmamI1VGVhekpQYkdIdEI1anpqLS1QM0lBM2x2eXMtbGVjSi1vYmN3em1tRjQ0ZVVyNFN5RVNJaFhGRG5rSlloT3FHOXZyQndBNEVzUTVMOWNDWDZpN3pHa3EtWkdMRWVRTGg1bUlRN0liMVkxNVE?oc=5",
+      "publishedAt": "2026-11-17T08:00:00.000Z",
+      "priority": "high",
+      "impact": "bearish",
+      "scope": "global",
+      "reason": "新闻涉及加息、美元走强或收益率上升，通常会提高持有黄金的机会成本，对金价形成压力。"
+    },
+    {
+      "id": "google-news-china-gold-波兰央行提前实现700吨黄金储备目标-行长提议2027年底增至1000吨-新浪财经",
+      "title": "波兰央行提前实现700吨黄金储备目标，行长提议2027年底增至1000吨 - 新浪财经",
       "source": "Google News China Gold",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0teHJ5eUZieHdEYUtXU3lYWG5qTHlBZmYyVXVlbUl2bVNfMmhTekdHVndRdWlXRm5IbEZNQXh0WmZBZUxHY1lTcm53LWxZSVYxbHlIY09KSU5hVndjdmN3XzR3V1dmbnpRSFFxUHUyNA?oc=5",
       "publishedAt": "2026-12-05T04:30:20.000Z",
@@ -113,6 +146,17 @@
       "reason": "新闻涉及央行购金、人民币汇率或国内黄金溢价，可能影响国内黄金需求和人民币计价表现。"
     },
     {
+      "id": "google-news-china-gold-imf给-黄金热-泼冷水-央行购金潮被夸大-盲目囤金可能付出高昂代价-市场参考-金十数据",
+      "title": "IMF给“黄金热”泼冷水：央行购金潮被夸大，盲目囤金可能付出高昂代价-市场参考 - 金十数据",
+      "source": "Google News China Gold",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIZXhyQk9hamhKWl9OM014WmZQYTJLMnVnY2Z5elZ0V0lXSjBpTm1PcGQybkxVVWI2UnB4eHpzVG0tQnZ4bVpXbFBwNFlqejQ?oc=5",
+      "publishedAt": "2026-12-04T13:12:34.000Z",
+      "priority": "medium",
+      "impact": "bullish",
+      "scope": "china",
+      "reason": "新闻涉及央行购金、人民币汇率或国内黄金溢价，可能影响国内黄金需求和人民币计价表现。"
+    },
+    {
       "id": "google-news-china-gold-imf论央行黄金储备-指出存在四大认知误区-金市直播-黄金网",
       "title": "IMF论央行黄金储备，指出存在四大认知误区_金市直播 - 黄金网",
       "source": "Google News China Gold",
@@ -124,33 +168,11 @@
       "reason": "新闻涉及央行购金、人民币汇率或国内黄金溢价，可能影响国内黄金需求和人民币计价表现。"
     },
     {
-      "id": "google-news-china-gold-imf论央行黄金储备-指出存在四大认知误区-新浪财经",
-      "title": "IMF论央行黄金储备，指出存在四大认知误区 - 新浪财经",
+      "id": "google-news-china-gold-imf论央行黄金储备-指出存在四大认知误区-外汇动态报道-汇通财经",
+      "title": "IMF论央行黄金储备，指出存在四大认知误区_外汇动态报道 - 汇通财经",
       "source": "Google News China Gold",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ1RWVTNSenFoaGdXTkRFY3Z6Tm84UVZjbmk3QmxIanFlN1hoWnhZaHRfWVBUNV9MSDlBUHpWVVpiRFE4UlV3S0hfb3REbU1JUlBuUF8tc2pkLXZiU1Y5VXF1bTNhMUJGc1ZwQS1wYUtCQkd3MlJxTTJ0bVFmYXFIM1VtUVVpeHpl?oc=5",
-      "publishedAt": "2026-12-04T03:26:00.000Z",
-      "priority": "medium",
-      "impact": "bullish",
-      "scope": "china",
-      "reason": "新闻涉及央行购金、人民币汇率或国内黄金溢价，可能影响国内黄金需求和人民币计价表现。"
-    },
-    {
-      "id": "google-news-china-gold-imf论央行黄金储备-指出存在四大认知误区-汇通财经",
-      "title": "IMF论央行黄金储备，指出存在四大认知误区 - 汇通财经",
-      "source": "Google News China Gold",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkZkJCX0NYUWRVY1BESXY2UjExckZLR0dCRmpxQ2N1WlRiVURuWktVcjJCSWtPd3VJVDhyUVRsVzhaYkMxYk1ZSm9MS3E3QzhKOTlaZHhlcFlRUTQ?oc=5",
-      "publishedAt": "2026-12-04T03:26:00.000Z",
-      "priority": "medium",
-      "impact": "bullish",
-      "scope": "china",
-      "reason": "新闻涉及央行购金、人民币汇率或国内黄金溢价，可能影响国内黄金需求和人民币计价表现。"
-    },
-    {
-      "id": "google-news-china-gold-imf给-黄金热-泼冷水-央行购金潮被夸大-盲目囤金可能付出高昂代价-sohu",
-      "title": "IMF给“黄金热”泼冷水：央行购金潮被夸大，盲目囤金可能付出高昂代价 - Sohu",
-      "source": "Google News China Gold",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRExVaXJ5YXU5MXBVWFpzZzhwbmwxVTVqX3RDWFRTSER2bjVkMUFFM3NkdzEyQU4yZHAwSzFPY1E3ektWNlN1YS0yN2VIMHZxdkU5aDFyVmUzUWdaS0dHdzFWcjY4SkxNMXNDdjFHTWNZUXRfa0MwNGR2NHllaG10U3J0RG9JMHhz?oc=5",
-      "publishedAt": "2026-12-04T02:18:35.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWN0dwTE5VQ0s2QWVpSHN4cUwySEhVVjlscFN3T0poLWVqMkxNV0Q5bWNTdzgyck1GaF9XOVdHZDlEV1pERGV3NnpYUUkwdkpNbXZJdFFmc1pTZw?oc=5",
+      "publishedAt": "2026-12-04T03:26:17.000Z",
       "priority": "medium",
       "impact": "bullish",
       "scope": "china",
@@ -239,28 +261,6 @@
       "source": "Google News China Gold",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qd0tPVWE3WWZOaUFOZTlLblpQdDM0eFo0UDQzQU1DSmExeUIteC13YUpUb0hsbUk0NFFUVXVnc2pjWHFxQU9BTE4zMm14MllYQWtncm15a3MyY2JmMXktcUkwS1ZPZw?oc=5",
       "publishedAt": "2026-09-20T07:00:00.000Z",
-      "priority": "medium",
-      "impact": "bullish",
-      "scope": "china",
-      "reason": "新闻涉及央行购金、人民币汇率或国内黄金溢价，可能影响国内黄金需求和人民币计价表现。"
-    },
-    {
-      "id": "google-news-china-gold-黄金储备-欧洲国家从北美提货为甚么-bbc",
-      "title": "黄金储备：欧洲国家从北美提货为甚么？ - BBC",
-      "source": "Google News China Gold",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YaFh0MU9ycF9maDBJLWFOVnBST2VLeXpfNXdOOEsxZHhQOHp6T2E2eVJVUG9wb1ZNazZpendpdno0QjVmVEVGTzd4bEhsMXZMWFdCMl9VeHZXTUliNXp1eWRCU2V0UdIBa0FVX3lxTE5ZVXQwZE9zY3ZnMERFM252QkF6RnFadGI3V0FjYkRNTlNsTjZuUWhQM3JUc0dDVi1ibHpQSjhFRENja2dZdjQ3TmI1WFlCQ1I3OGFqc3U1Qy1GZHdnM0pOanFSeERPS1JYLU9n?oc=5",
-      "publishedAt": "2026-09-07T07:00:00.000Z",
-      "priority": "medium",
-      "impact": "bullish",
-      "scope": "china",
-      "reason": "新闻涉及央行购金、人民币汇率或国内黄金溢价，可能影响国内黄金需求和人民币计价表现。"
-    },
-    {
-      "id": "google-news-china-gold-全球央行购金趋势-央行购金积极消息频传-world-gold-council",
-      "title": "全球央行购金趋势：央行购金积极消息频传 - World Gold Council",
-      "source": "Google News China Gold",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0yNkl6R3pYNTQzOWhTWHIxRnZPbGRURHdzb1M2VmEtdDUzeTNSVDRnVHdlSXEzM2hfaHJDdDZFWlNZMnF3aWVPQ0U4OXJaZU52cURYd0xucGl0T3dtTjlN?oc=5",
-      "publishedAt": "2026-09-03T07:00:00.000Z",
       "priority": "medium",
       "impact": "bullish",
       "scope": "china",
