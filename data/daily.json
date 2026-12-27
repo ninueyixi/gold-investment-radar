@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-26",
-  "generatedAt": "2026-12-26T02:40:50.211Z",
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T02:02:55.454Z",
   "news": [
     {
       "id": "google-news-gold-macro-gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path-bloomberg",
@@ -83,7 +83,7 @@
       "id": "google-news-gold-macro-gold-hits-more-than-three-week-low-as-oil-driven-inflation-fears-lift-yie",
       "title": "Gold hits more than three-week low as oil-driven inflation fears lift yields - CNBC",
       "source": "Google News Gold Macro",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUzhsVDlzZzIza2pta21GR0xUNnVVSktaX2g1YVBRbFZCM1Y2N0N1YXU3cDFwYWFhWGNCVWROa2RPbjJiR0wxMHVLRXR3ampWYWFhNVlVbXBTUkRGb1RUNWw2bDRvYmNGV2V4ZWIzSDJKTVZwU3lwUTZPZFJQZ0JZbDR3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUzhsVDlzZzIza2pta21GR0xUNnVVSktaX2g1YVBRbFZCM1Y2N0N1YXU3cDFwYWFhWGNCVWROa2RPbjJiR0wxMHVLRXR3ampWYWFhNVlVbXBTUkRGb1RUNWw2bDRvYmNGV2V4ZWIzSDJKTVZwU3lwUTZPZFJQZ0JZbDR30gGHAUFVX3lxTE5FTlV6cVNDWm95MkFPSld0ZXZiMHpILXlqX09waEdtZVgxa1A4S3VuUk5hNmduaWlHVS15M1lmalptNUFlM2g1WTJnRldMaVAyTXdpU18yY2s3MlFmN2ZYZWRLZkZnYXo3d2FqOG9LLWk2Wjd0LUtETGVEcjNtY19SSWdRdm5sQQ?oc=5",
       "publishedAt": "2026-12-22T02:44:00.000Z",
       "priority": "high",
       "impact": "bullish",
@@ -91,15 +91,26 @@
       "reason": "新闻涉及降息、通胀、避险或地缘风险，通常会降低持有黄金的机会成本或提升避险需求。"
     },
     {
-      "id": "google-news-gold-macro-gold-little-changed-ahead-of-us-inflation-test-nasdaq",
-      "title": "Gold Little Changed Ahead Of US Inflation Test - Nasdaq",
+      "id": "google-news-gold-macro-gold-falls-on-dollar-strength-higher-energy-prices-stir-hawkish-fed-bets-",
+      "title": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets - CNBC",
       "source": "Google News Gold Macro",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdXloTEs4UGRmLUo0RG9Nc2tDTHlhZ0xJaDRsTE44WnZLRWNDaXlZenpPWEwyd3QzbFpLWUl3ZHp6cXpiNzd1aHo1ZnZ3R2U0MDJXZTBEd1V5Vk53Y05yLUlObUZpV1NQRk12aGdwRzlud25YZEFLZ21KOFZqb0ZqcQ?oc=5",
-      "publishedAt": "2026-12-21T10:04:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQVVUeklyY0E4eWgxMUdhZFM4WGN2NlF0OW9LVjdyUDFMM0RVNW1DUXlRSjNablRDTW00eHQ1WkxKNWRYYWRid0dCeFlRYWU0TWtZOXVDQndjWFdxeFdINDFCNkZJekltNzNFdTVFSFFYUnpqX1Q5MnlRcjNDN3ZUaWZR0gGHAUFVX3lxTE1sdGhiVW45U2dJWHFJRnpLNDc3bnpGZEt1b3ZseHFjY0d0NVdBczdmQ0RyM0RNcmV6bl9VU0FxRV9wV042c3FfTWNFTy01X2FNUUN2UEIxclRtcFRTTmlPaHRhaExNclBjcjJkNVIzSlNGTU56NTlXWGNLNnVIYjh3RnJQcW4yOA?oc=5",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
       "priority": "high",
-      "impact": "bullish",
+      "impact": "bearish",
       "scope": "global",
-      "reason": "新闻涉及降息、通胀、避险或地缘风险，通常会降低持有黄金的机会成本或提升避险需求。"
+      "reason": "新闻涉及加息、美元走强或收益率上升，通常会提高持有黄金的机会成本，对金价形成压力。"
+    },
+    {
+      "id": "google-news-china-gold-中美货币巅峰战-中国以黄金-镀金-人民币-正面挑战美元霸权-搜狐网",
+      "title": "中美货币巅峰战：中国以黄金“镀金”人民币，正面挑战美元霸权！ - 搜狐网",
+      "source": "Google News China Gold",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb29QSkFELUxYd1JUekdaeDY5TllsNFB5YzVVdWNUQW1hc3JJTVIyLVdlUWExd29NTE92REE0bnBfUlQxSmh1SmJhb09VTEtPcFpRMTNlUVpMTzNfNjV4U3hCLVg4dzdtT1lDNGtTTktzNHBmbjhhMW5kelJ1bFE0aUYzRUxnRDJwY3UxWQ?oc=5",
+      "publishedAt": "2026-12-26T04:37:00.000Z",
+      "priority": "medium",
+      "impact": "bullish",
+      "scope": "both",
+      "reason": "新闻涉及央行购金、人民币汇率或国内黄金溢价，可能影响国内黄金需求和人民币计价表现。"
     },
     {
       "id": "google-news-china-gold-环球财经-吉尔吉斯斯坦央行黄金储备量5年增长2-5倍-中国金融信息网",
@@ -168,21 +179,10 @@
       "reason": "新闻涉及央行购金、人民币汇率或国内黄金溢价，可能影响国内黄金需求和人民币计价表现。"
     },
     {
-      "id": "google-news-china-gold-我国黄金储备24连增-原因揭秘-新浪财经-金融信息服务商",
-      "title": "我国黄金储备24连增，原因揭秘 - 新浪财经_金融信息服务商",
+      "id": "google-news-china-gold-世界黄金协会-11月金价继续回落连续第三个月下跌中国央行购金需求保持稳健-滚动新闻-财经-证券之星",
+      "title": "世界黄金协会：11月金价继续回落连续第三个月下跌中国央行购金需求保持稳健_滚动新闻_财经 - 证券之星",
       "source": "Google News China Gold",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPbXZnLTlTS3ZHbFNMSFdyZExnV2xtdWJ0Y2R6bjZKZ2dXakxRS3gwektWeVJWM2dJS2FIYm10ZGJ5YzQzaHdoN19TYkFYOE1HRW9WLVNHVmU1blItYzQ1Y2ttd2p6NnJxQ192ZEdGc1BHT0ZfX2tyZzRHNmVSYTNZMjNFUk9pNk4yMUpxU0NCMzZhSGJIUUFNa0p1RjNjcm1fSzhOc0JZek9Rc0k2UGNSVHR4RGE5OUNZbURhS25MQjFEUGxVTTFiUlJfOFJaLVo1SnZLNjRaWUY5dUQ3UUFPOEhqTGR5YXdDaG1GODRrVGdpUTgyR2lHU2E3NzdfZVRRYm1vY245dGE?oc=5",
-      "publishedAt": "2026-12-21T19:25:08.000Z",
-      "priority": "medium",
-      "impact": "bullish",
-      "scope": "china",
-      "reason": "新闻涉及央行购金、人民币汇率或国内黄金溢价，可能影响国内黄金需求和人民币计价表现。"
-    },
-    {
-      "id": "google-news-china-gold-世界黄金协会-11月金价继续回落连续第三个月下跌中国央行购金需求保持稳健-滚动新闻-证券之星",
-      "title": "世界黄金协会：11月金价继续回落连续第三个月下跌中国央行购金需求保持稳健_滚动新闻 - 证券之星",
-      "source": "Google News China Gold",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HaHUtX1dDUWJKOU9FYXBTSERHX2N2bnFKNVRUbnZ6c3dNMFI1OXhzWEZGUy15ZGZyUVpzS25UWnBmQ0RqY1N6aDlFWmRNazB4S0tuRlhCakpubUJHU19DZUpqZ2M?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MWnpGVkVWS0pJQ3dPT19LdHFvbmZjTVVnQ0pPS293UWZlSTZEak1ESm5RUlk2cUpkNEtPOGc3clFNTEhxck9qOThjUFFINDM4SlNnRWJMS1pVTmJmUXc5aw?oc=5",
       "publishedAt": "2026-12-21T12:32:05.000Z",
       "priority": "medium",
       "impact": "bullish",
@@ -223,17 +223,6 @@
       "reason": "新闻涉及央行购金、人民币汇率或国内黄金溢价，可能影响国内黄金需求和人民币计价表现。"
     },
     {
-      "id": "google-news-china-gold-11月末我国外储规模33841亿美元-央行黄金储备-25连增-china-daily",
-      "title": "11月末我国外储规模33841亿美元 央行黄金储备“25连增” - China Daily",
-      "source": "Google News China Gold",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLTNYcjkxYkhrWFNidnRua0c4SDEzVkZxX2ZwVk83d2YwUEM5LUdRRFpqeG5Fd2RCQmk2RjlXbzh0Q0xsSnAtYXB1aU1KV3o5SEZVbXNaVGFOSE5FSFNpT0RxRURCVkhKc21qMzJ6SHloa2NXclhEYm51QUJRTm94eWVjRQ?oc=5",
-      "publishedAt": "2026-12-08T01:42:23.000Z",
-      "priority": "medium",
-      "impact": "bullish",
-      "scope": "both",
-      "reason": "新闻涉及央行购金、人民币汇率或国内黄金溢价，可能影响国内黄金需求和人民币计价表现。"
-    },
-    {
       "id": "google-news-china-gold-中国央行黄金储备-25连增-报7894万盎司-中国新闻网",
       "title": "中国央行黄金储备“25连增” 报7894万盎司 - 中国新闻网",
       "source": "Google News China Gold",
@@ -260,6 +249,17 @@
       "title": "中国连续25个月增持黄金储备 11月增加64万盎司 - 财新",
       "source": "Google News China Gold",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9TOWRGZ0w5eU5iR25JUGtTMG52aVFWekwybEpYRjY4RFpzQmxtYXZCTXgtT3UwM3JhX1VHLVJCcTJBZExxYVRMVXJlejAweUNWRTltWEQ4c3ZMRHJwRW5tTlVB?oc=5",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "priority": "medium",
+      "impact": "bullish",
+      "scope": "china",
+      "reason": "新闻涉及央行购金、人民币汇率或国内黄金溢价，可能影响国内黄金需求和人民币计价表现。"
+    },
+    {
+      "id": "google-news-china-gold-黄金储备连续25个月增加-11月增加64万盎司-thepaper-cn",
+      "title": "黄金储备连续25个月增加，11月增加64万盎司 - ThePaper.cn",
+      "source": "Google News China Gold",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oMno0bjZoMUZRQ05jX0dlYkhaVWdnM0VnYjVJSGlsOTFkM2g3a01NSVlJWnFJdHJIOV80YUFaMFpIVXllRU4xR0JldmtGNC1nLTZnNkpNbWlORXRERWFEZw?oc=5",
       "publishedAt": "2026-12-07T08:00:00.000Z",
       "priority": "medium",
       "impact": "bullish",
