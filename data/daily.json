@@ -1,13 +1,46 @@
 {
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T04:29:27.933Z",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T03:06:37.646Z",
   "news": [
     {
-      "id": "google-news-gold-macro-firm-dollar-and-fed-rate-hike-bets-pressure-gold-prices-mining-com",
-      "title": "Firm dollar and Fed rate hike bets pressure gold prices - Mining.com",
+      "id": "google-news-gold-macro-gold-holds-decline-as-treasury-yields-climb-on-inflation-risk-bloomberg-c",
+      "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk - Bloomberg.com",
       "source": "Google News Gold Macro",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcHVZanRMa0tlUC1xZ2ItU3Y3R2tXSXhPcHIzM255a2NHaW4wbFNBQkUyVTc4cXIzNnBHRVBPSEJwa1RES2pWU0V5SkhjanhRNFBlakFsLWhET19ab3lXUWNtSlJrNmFyMXJuczdQRUJ2eWpaam9XTzNjaGF4ek1KS01DSVNFdE1jY18w?oc=5",
-      "publishedAt": "2026-12-28T18:04:45.000Z",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcER6SzdQVHR1N2NZY1FQOEdUX1hXVmNGWXdSNnEyQVctbXdES25Ga19ySF9hUzZaZzU2WnZRQW5MbjhRbDF5R0tSNVNtUmNNaTNVeDJ6djR5aEVWSHJxTnJoaUV1RU1TcjNHQkg4RzJZOWZZaEp1SUhseVVkRkk1Uzg3OV9GalZHN1BUU2xPdkJyV1dJNVdyX1A4WkQxajZRWlVzbGdiM3hCT2ozMUpiaVJR?oc=5",
+      "publishedAt": "2026-12-29T23:32:32.000Z",
+      "priority": "high",
+      "impact": "bullish",
+      "scope": "global",
+      "reason": "新闻涉及降息、通胀、避险或地缘风险，通常会降低持有黄金的机会成本或提升避险需求。"
+    },
+    {
+      "id": "google-news-gold-macro-gold-falls-toward-3-540-silver-surrenders-gains-as-u-s-dollar-strengthens",
+      "title": "Gold falls toward $3,540, silver surrenders gains as U.S. dollar strengthens, Treasury yields climb – Kitco PM Report - Kitco",
+      "source": "Google News Gold Macro",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYWhmWUtWYmE0NEZuV01HUW9CTmNBQ0ZzQUJOZ1JXWXc2cGRfTk83ZlZvT3ItZFVUd28yc2J2TFFyVDR3a2hXaHB5SngzcFRVUmVHYjhDRU1LbU9VMXZELWh5SFVjcTdfNE43ZmJjQzlUcFZ5SW5oV3Q4NEdtcVhySVAwOEhJXzgwTTQxeGs3aVhUZlY0cFJvaUE2eXMxQU9CeTNWRXYxTW5JbGNyQU15X0dJM1E?oc=5",
+      "publishedAt": "2026-12-29T22:37:55.000Z",
+      "priority": "high",
+      "impact": "bullish",
+      "scope": "global",
+      "reason": "新闻涉及降息、通胀、避险或地缘风险，通常会降低持有黄金的机会成本或提升避险需求。"
+    },
+    {
+      "id": "google-news-gold-macro-gold-slides-to-one-month-low-as-hawkish-fed-outlook-weighs-fxstreet",
+      "title": "Gold slides to one-month low as hawkish Fed outlook weighs - FXStreet",
+      "source": "Google News Gold Macro",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZHZwMnFQanY3b3owbERyWEYxaERwYUZuUzZZRHVyazhSYkZYb1RaOVNpSGgtSDgtZlF2RWh4WmUyV0VfUEN6RmY1VFNlQ2duc0F4OVNHZkhpZkNEdzZyUW8zVzBzWW9MUnNRbUlqZWkxb3dWVkxNRncxc3VOUmdKODdWNXlpS3p2UXlKM0hwS0JjY3ZEeVQ4OEFBd3ZzR3E0OHY0ZUVyRQ?oc=5",
+      "publishedAt": "2026-12-29T16:01:23.000Z",
+      "priority": "high",
+      "impact": "bearish",
+      "scope": "global",
+      "reason": "新闻涉及加息、美元走强或收益率上升，通常会提高持有黄金的机会成本，对金价形成压力。"
+    },
+    {
+      "id": "google-news-gold-macro-firm-dollar-and-fed-rate-hike-bets-pressure-gold-arab-news",
+      "title": "Firm dollar and Fed rate hike bets pressure gold - Arab News",
+      "source": "Google News Gold Macro",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdEFiRFdfUk9MSExNUWNXSzRNbUZaVWJUVUMzZkZtcnZ0Z0hJcGQwOXZaSVVGU1FZd095SGpvZ3JaZTVKZmtYMlgzd3Fnak9sVE5pV2otRS13WmtiekNkS0ZUOGFlUHRxeFhsYUl0RUJ4Z1RMWFc4U3g4VXlFUWEyRnpHdUFMU1RwYWp0a20xYzFVMHhL?oc=5",
+      "publishedAt": "2026-12-28T20:11:47.000Z",
       "priority": "high",
       "impact": "bearish",
       "scope": "global",
@@ -18,7 +51,7 @@
       "title": "Gold slides over 1% as strong dollar, Fed hike bets weigh - Reuters",
       "source": "Google News Gold Macro",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5",
-      "publishedAt": "2026-12-28T02:50:00.000Z",
+      "publishedAt": "2026-12-28T19:45:46.000Z",
       "priority": "high",
       "impact": "bearish",
       "scope": "global",
@@ -36,36 +69,14 @@
       "reason": "新闻涉及加息、美元走强或收益率上升，通常会提高持有黄金的机会成本，对金价形成压力。"
     },
     {
-      "id": "google-news-gold-macro-gold-near-one-month-low-as-us-rate-hike-bets-persist-despite-soft-inflati",
-      "title": "Gold near one-month low as US rate-hike bets persist despite soft inflation data - CNBC",
-      "source": "Google News Gold Macro",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTjZOUnU3ZXc5dHNWTTJzMnZvcUJkVms2SXYxb3hPOWhDVG93dF9LT2FoQVBGdk1HeVVNaW1YU3dEUDJUZS1xeW1pT19mUzZnYmlnRndEZTRfRXZtWFhCVks0SkFKYlE1dktxbEdhZVpNb1lNcTUxSndZTDNuYzgwYUhB0gGHAUFVX3lxTE5ycTVWOGFZaHRxUXFoTlNjNjlnUkRuUzVuSW1hbXl2Y1JQQ3Q5YzZYT0R2aGZkWEJsZ09XMG9pU040UmJvVWJTZ1JSWlhodU9YM0xXNEJwRmR5M1hraGpNdDBwaWJiS19XMnhWOTVuU29rWGx6YXJmd3UxZUZncklET2lpSV9kOA?oc=5",
-      "publishedAt": "2026-12-23T04:46:00.000Z",
-      "priority": "high",
-      "impact": "bullish",
-      "scope": "global",
-      "reason": "新闻涉及降息、通胀、避险或地缘风险，通常会降低持有黄金的机会成本或提升避险需求。"
-    },
-    {
-      "id": "google-news-china-gold-人民币黄金期货2712期货价格-走势-图表-moomoo",
-      "title": "人民币黄金期货2712期货价格、走势、图表 - Moomoo",
+      "id": "google-news-china-gold-香港财库局披露2027年重点规划-推出人民币实物黄金期货筹备t-1结算-滚动新闻-证券之星",
+      "title": "香港财库局披露2027年重点规划：推出人民币实物黄金期货筹备T+1结算_滚动新闻 - 证券之星",
       "source": "Google News China Gold",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FSXBZdUZSSFRwQzlRVWhQVWFRd0w2SU1fLU92VnExY2RnLWRlOEdpMk9vcFY2SzluQ2JObGtuZkRLX2taaDNJNl83VDFMUFdsNEJBck1NNmpSZw?oc=5",
-      "publishedAt": "2026-12-28T11:35:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9najVZSEZMSG4yQnlVcENQWUtzRHFscjJtaWN1XzBCS1RCX2IwRXA3UWQzdzJPc1p0MDlBSUVWZmN6Zmx6eTFOMHFySGlGV2VnelFXSVFpZVpvYlRDSlhOeEtKX1Y?oc=5",
+      "publishedAt": "2026-12-28T07:50:04.000Z",
       "priority": "medium",
       "impact": "bullish",
       "scope": "china",
-      "reason": "新闻涉及央行购金、人民币汇率或国内黄金溢价，可能影响国内黄金需求和人民币计价表现。"
-    },
-    {
-      "id": "google-news-china-gold-机构-央行购金托底金价-预期2027年底黄金至4650美元-盎司-证券之星",
-      "title": "机构：央行购金托底金价 预期2027年底黄金至4650美元/盎司 - 证券之星",
-      "source": "Google News China Gold",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPZEtoMGJkWjQzckYzd01FekxwWXhlSnZVMDh0NkE2cXVOTEI1Q1VJbVhFOUEwV3o4bE9iNGE3Y2FSa05jTDRDVDFDS0RpRm9IQ3I3T0x3MmZaX1VxckFEUGdSWjk?oc=5",
-      "publishedAt": "2026-12-28T09:33:02.000Z",
-      "priority": "medium",
-      "impact": "bullish",
-      "scope": "both",
       "reason": "新闻涉及央行购金、人民币汇率或国内黄金溢价，可能影响国内黄金需求和人民币计价表现。"
     },
     {
@@ -91,11 +102,11 @@
       "reason": "新闻涉及央行购金、人民币汇率或国内黄金溢价，可能影响国内黄金需求和人民币计价表现。"
     },
     {
-      "id": "google-news-china-gold-波黑央行黄金储备创历史新高-新浪财经",
-      "title": "波黑央行黄金储备创历史新高 - 新浪财经",
+      "id": "google-news-china-gold-人民币黄金期货-上海有色金属网",
+      "title": "人民币黄金期货 - 上海有色金属网",
       "source": "Google News China Gold",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTVRfbm1jb3RLUy1GVVprNGlyMzdaRjY5ZVp0UUZXR3VyT0ZEc1JuR25EYlA4aE5IQ3lwWTcxekwxWmNLNlZnbEJSMy1XZ2FuQnliY0xDZndOak5hUnltWlN6VlJFRUdvTEJtNWIyV29kWlREWVcyb210eWVzR3hsZg?oc=5",
-      "publishedAt": "2026-12-24T07:42:47.000Z",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONWJkT0MzR0lYeEJXanhBeWNNM3hCNEtGOUFIaENxakU0SldsSWdhQ3VHYzhpR3VIN2txTHd3WHlqNUpEdVJFekluV00wdTRTR3lzY0ZmczUyNWFqNHozQnZtbGM4aUcydzhHMEdNcFU0aDVVQzRzUld6aVBVMUhYVjU4LWlVNTctVFMxb1Y4c2VaWWs1UHFJ?oc=5",
+      "publishedAt": "2026-12-21T10:38:32.000Z",
       "priority": "medium",
       "impact": "bullish",
       "scope": "china",
@@ -146,17 +157,6 @@
       "reason": "新闻涉及央行购金、人民币汇率或国内黄金溢价，可能影响国内黄金需求和人民币计价表现。"
     },
     {
-      "id": "google-news-china-gold-香港交易所拟推人民币黄金期货-由上海黄金交易所提供实物交割支持-东方财富",
-      "title": "香港交易所拟推人民币黄金期货 由上海黄金交易所提供实物交割支持 - 东方财富",
-      "source": "Google News China Gold",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kUE1NQUZyZldXd0RYVnRUQWVKalcwRFAtbHlNWkExdU5qR3lCdE15U3V6UDhYV2VqZk1ka1dOUjZ0T2hLVmwwbjVXNUw0SHVMek9WeTBYcEFHMXlaRHVTeg?oc=5",
-      "publishedAt": "2026-12-07T12:33:57.000Z",
-      "priority": "medium",
-      "impact": "bullish",
-      "scope": "china",
-      "reason": "新闻涉及央行购金、人民币汇率或国内黄金溢价，可能影响国内黄金需求和人民币计价表现。"
-    },
-    {
       "id": "google-news-china-gold-中国连续25个月增持黄金储备-11月增加64万盎司-财新",
       "title": "中国连续25个月增持黄金储备 11月增加64万盎司 - 财新",
       "source": "Google News China Gold",
@@ -179,10 +179,10 @@
       "reason": "新闻涉及央行购金、人民币汇率或国内黄金溢价，可能影响国内黄金需求和人民币计价表现。"
     },
     {
-      "id": "google-news-china-gold-港交所拟明年下半年推出人民币黄金期货-上金所提供实物交割支持-21财经",
-      "title": "港交所拟明年下半年推出人民币黄金期货，上金所提供实物交割支持 - 21财经",
+      "id": "google-news-china-gold-香港交易所拟推人民币黄金期货-证券日报",
+      "title": "香港交易所拟推人民币黄金期货 - 证券日报",
       "source": "Google News China Gold",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcmFFbDMwZUNZcHZqTF9pdHB6UDRiaFdmS00tZVBDaWZzemtPMTJXMGtnLXVSU2tWUVR1c1h3djNKOGVsR3JXRnJwb0JLaWFTUVVKelBadlBzY0VOOEhOMDFaUVN5Nkpxa3pCVnVLa0h5R240OTVmQWZmU0p1RHl3MUx0cDVicDl4SnMxV2wzcjd0N1JE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB6NVlLNHREUE41c2o5dEFvTjVld1VOOEhHTkczZUpPYjdLYVFSSk1GbEd4dkNFbDJBYzlpV3VZSENhVTRMcF8tU0VqbzUxYkZENFdfNTZ2eEd0ZjZPSjNZS3pWS0FlWHBJS3lac3FWbHJaa2x5bmhF?oc=5",
       "publishedAt": "2026-12-07T08:00:00.000Z",
       "priority": "medium",
       "impact": "bullish",
@@ -201,10 +201,10 @@
       "reason": "新闻涉及央行购金、人民币汇率或国内黄金溢价，可能影响国内黄金需求和人民币计价表现。"
     },
     {
-      "id": "google-news-china-gold-中国央行黄金储备-25连增-报7894万盎司-中国新闻网",
-      "title": "中国央行黄金储备“25连增” 报7894万盎司 - 中国新闻网",
+      "id": "google-news-china-gold-中国央行连续25个月增持黄金储备-新京报",
+      "title": "中国央行连续25个月增持黄金储备 - 新京报",
       "source": "Google News China Gold",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55cEU3YWt3WUU4TWdCNFBwTzZqZGdSNnVWWk1SWXlXQWY5RGtieGhzRWxBTm5CSnBMa1B3R1dMcjlTRVNwcWdUc2ttUVc3dmxWRWpFY0lrUWNGU2R3Tjdha21sX2ZxMnJF?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oTTd4VXJ1ZDhncmZhR2xLNVk3eFVaUTBZYWZuZE5Kc25JMk81ZmtCNDEwY0JfRXhoTjBXWmViX3dQOGxXRkVJQXo4bGpYUnVlUlRlWlRBY3JUSTFNbXBFVFE4Y1c?oc=5",
       "publishedAt": "2026-12-07T08:00:00.000Z",
       "priority": "medium",
       "impact": "bullish",
@@ -212,10 +212,10 @@
       "reason": "新闻涉及央行购金、人民币汇率或国内黄金溢价，可能影响国内黄金需求和人民币计价表现。"
     },
     {
-      "id": "google-news-china-gold-香港交易所拟推人民币黄金期货-由上海黄金交易所提供实物交割支持-新京报",
-      "title": "香港交易所拟推人民币黄金期货 由上海黄金交易所提供实物交割支持 - 新京报",
+      "id": "google-news-china-gold-港交所联手上海黄金交易所-人民币黄金期货计划2027下半年在港挂牌交易-上观",
+      "title": "港交所联手上海黄金交易所，人民币黄金期货计划2027下半年在港挂牌交易 - 上观",
       "source": "Google News China Gold",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DdzNQSmhDODFHVDY5WFVoTG5IcTZSRVRqT0hlQ0lhUEUtcVJNNHgzdWVqSnFLemdoaWc1b0N0RzNkekR1T2VnQ2o2dERKbWhiQzBXSnlzMjNYdUo5bWl4OE1fQTk?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VTnVzaV95eVBfUWlXZlVqdTk2ZlU3Ulk1ZzJ0eGJFMlhzLWdfYWpKbzdfV3lldm5xUnFEallKdmRNbjBQQWVfNDB3MUQtMDJoVjJIcjJtZkNkUQ?oc=5",
       "publishedAt": "2026-12-07T08:00:00.000Z",
       "priority": "medium",
       "impact": "bullish",
@@ -245,6 +245,17 @@
       "reason": "新闻涉及央行购金、人民币汇率或国内黄金溢价，可能影响国内黄金需求和人民币计价表现。"
     },
     {
+      "id": "google-news-china-gold-选举落地-央行购金共振-黄金股集体爆发-年内4500大关可期-附股-东方财富",
+      "title": "选举落地+央行购金共振 黄金股集体爆发 年内4500大关可期？(附股) - 东方财富",
+      "source": "Google News China Gold",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tWDNjclpXYUxFcnBvSzlUUFE3RnFsUkN2YTc1ejVjcXdoN01uYm5Qc2ZRUC1UT1U5VWVabkNmcjRadkd6WkhCOHVoTmthRDQ4akVMZlFFdHlsbXdMcXM0Sg?oc=5",
+      "publishedAt": "2026-11-05T08:00:00.000Z",
+      "priority": "medium",
+      "impact": "bullish",
+      "scope": "china",
+      "reason": "新闻涉及央行购金、人民币汇率或国内黄金溢价，可能影响国内黄金需求和人民币计价表现。"
+    },
+    {
       "id": "google-news-china-gold-全球央行黄金储备现分化-分析师-影响有限-不改金价长期上涨趋势-财联社",
       "title": "全球央行黄金储备现分化！分析师：影响有限，不改金价长期上涨趋势 - 财联社",
       "source": "Google News China Gold",
@@ -254,17 +265,6 @@
       "impact": "bullish",
       "scope": "china",
       "reason": "新闻涉及央行购金、人民币汇率或国内黄金溢价，可能影响国内黄金需求和人民币计价表现。"
-    },
-    {
-      "id": "google-news-gold-macro-gold-stuck-in-consolidation-around-3-600-as-expert-says-federal-reserve-h",
-      "title": "Gold Stuck in Consolidation Around $3,600 as Expert Says Federal Reserve Has Limited Room to Hike Further, 2027 Bull Run Is Charging Up - finance.biggo.com",
-      "source": "Google News Gold Macro",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VVHdOV2hqamgxU3JzNWdjZXM1NzRFa213QXBTWk9MdVdFOHVmTkl0dXlKTnY0OVJ4Sm1tMEhTanl3bXdCa1F4UWJkREJrVUd1bGhZMGJYcVRrZklFczdoLWF3TnV1NW9RZC1HQXNMcEJZQlJxdmc?oc=5",
-      "publishedAt": "2026-12-29T03:25:00.000Z",
-      "priority": "low",
-      "impact": "neutral",
-      "scope": "global",
-      "reason": "暂未命中明确的黄金影响规则，建议作为低优先级市场背景信息观察。"
     }
   ]
 }
